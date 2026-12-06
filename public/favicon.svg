@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#073F32"/>
+  <path d="M14 42 Q32 28 50 42" stroke="#A88838" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="32" y="30" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-weight="800" font-size="20" fill="#F8F6EF">تك</text>
+</svg>

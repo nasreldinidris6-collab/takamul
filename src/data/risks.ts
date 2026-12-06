@@ -1,0 +1,14 @@
+import type { Risk } from "@/lib/types";
+
+export const RISKS: Risk[] = [
+  { id: "r-01", titleAr: "تأخر ترسية أعمال البنية التحتية — الطريق الدائري", descriptionAr: "تأخر استلام الموقع من المقاول الرئيسي وتعذّر البدء الفعلي للأعمال.", projectId: "p-001", entityId: "e-roads", severity: "high", status: "awaiting_decision", openedDate: "2027-09-15", dueDate: "2027-11-05", ownerAr: "فريق المشروع" },
+  { id: "r-02", titleAr: "ضعف تحديث بيانات جهة شريكة", descriptionAr: "عدم انتظام تحديث البيانات التشغيلية من إحدى الجهات.", entityId: "e-investor", severity: "medium", status: "coordinating", openedDate: "2027-10-01", dueDate: "2027-11-15", ownerAr: "مكتب إدارة المشروع" },
+  { id: "r-03", titleAr: "خطر تجاوز الموازنة — المنطقة الصناعية", descriptionAr: "ارتفاع تكاليف المواد قد يؤدي إلى تجاوز الموازنة بـ 7%.", projectId: "p-003", entityId: "e-industry", severity: "high", status: "in_progress", openedDate: "2027-10-10", dueDate: "2027-12-01", ownerAr: "لجنة المالية" },
+  { id: "r-04", titleAr: "تأخر دراسة الحفاظ المعماري — السوق التراثي", descriptionAr: "عدم إنجاز دراسة الحفاظ المعماري في الوقت المحدد.", projectId: "p-011", entityId: "e-tourism", severity: "medium", status: "escalation_required", openedDate: "2027-09-05", dueDate: "2027-11-20", ownerAr: "فريق المشروع" },
+  { id: "r-05", titleAr: "اعتماد مواقع كاميرات المرور", descriptionAr: "بطء اعتماد المواقع من الجهات المعنية.", projectId: "p-008", entityId: "e-moi", severity: "high", status: "awaiting_decision", openedDate: "2027-09-25", dueDate: "2027-11-10", ownerAr: "لجنة السلامة المرورية" },
+  { id: "r-06", titleAr: "عدم اكتمال تمويل محطة الطاقة الشمسية", descriptionAr: "عدم اعتماد المرحلة الثانية من التمويل.", projectId: "p-014", entityId: "e-mewa", severity: "critical", status: "escalation_required", openedDate: "2027-09-01", dueDate: "2027-10-30", ownerAr: "الجهة الممولة" },
+  { id: "r-07", titleAr: "ضعف مؤشرات رضا المستفيدين — الخدمات الصحية", descriptionAr: "مؤشرات رضا دون الهدف المخطط.", entityId: "e-moh", severity: "medium", status: "in_progress", openedDate: "2027-10-18", ownerAr: "إدارة الجودة" },
+  { id: "r-08", titleAr: "ضغط على موارد الدفاع المدني في موسم الذروة", descriptionAr: "الحاجة لمعدات إضافية لمواجهة الذروة.", entityId: "e-civd", severity: "low", status: "new", openedDate: "2027-10-22", ownerAr: "إدارة التشغيل" },
+  { id: "r-09", titleAr: "تأخر استلام أرض مجمع الملاعب", descriptionAr: "تأخر إجراءات استلام الأرض من البلدية.", projectId: "p-016", entityId: "e-sports", severity: "medium", status: "coordinating", openedDate: "2027-09-30", ownerAr: "لجنة الأراضي" },
+  { id: "r-10", titleAr: "عدم إنجاز شبكة الصرف للحي الشمالي", descriptionAr: "تأخر الأعمال بنسبة تجاوزت 10%.", projectId: "p-025", entityId: "e-mewa", severity: "high", status: "in_progress", openedDate: "2027-10-05", dueDate: "2027-12-15", ownerAr: "فريق المشروع" },
+];
